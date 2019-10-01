@@ -1,6 +1,7 @@
 <h1 align="center"># MUTHO</h1>
 <h4 align="center">Reasoner da utilizzare: HermiT 1.4.3.456</h4>
 
+Italiano | [English](WIKI_EN.md)
 
 Benvenuto nell'implementazione ufficiale dell'ontologia mutho (music and theater ontology) sviluppata da Promemoria Group.
 Questa ontologia serve a raccogliere informazioni riguardanti le opere teatrali.
