@@ -10,6 +10,7 @@ Le informazioni raccolte spaziano dal compositore dell'opera, ai ballerini parte
 - [Tratti Distintivi](#tratti-distintivi)
 - [Reasoner Da Utilizzare](#reasoner-da-utilizzare)
 - [Descrizione Ontologia](#descrizione-ontologia)
+  - [Componenti Esterne](#componenti-esterne)
   - [Classi](#classi)
   - [Object Properties](#object-properties)
   - [Data Properties](#data-properties)
@@ -23,6 +24,19 @@ Questa ontologia serve per catalogare e registrare informazioni riguardanti la m
 Basata su ontologie già esistenti come FRBR (Functional Requirements for Bibliographic Records) e CIDOC, un'ontologia che descrive il dominio dei beni culturali, nella prospettiva dei musei.
 Come nel caso di Doremus Ontology sono state utilizzati riferimenti ad ontologie esterne come FRBR, schema.org, FOAF, lukeBlaney.
 
+## Reasoner Da Utilizzare
+
+Reasoner da utilizzare: HermiT 1.4.3.456
+
+Il ragionamento automatico, integrato negli editor di ontologie come Protégé sotto forma di plugin, svolge importanti funzioni per l'editing di ontologie.
+Non solo, infatti, permette all'utente di verificare le inferenze possibili sull'ontologia, e in particolare sugli individui che ne costituiscono la A-Box, ma supporta inoltre la progettazione e l'editing dell'ontologia stessa come insieme di classi e proprietà (T-Box).
+Per quanto riguarda il ragionamento automatico sulle classi il reasoner è in grado di effettuare inferenze sulla gerarchia delle classi ed individuare e segnalare eventuali inconsistenze.
+Nell'ambito degli individui il ragionamento automatico viene utilizzato per collocare automaticamente un individuo nella classe implicata dalle sue caratteristiche.
+Anche in questo caso il reasoner è in grado di riconoscere eventuali inconsistenze come ad esempio quella riguardante l'impossibilità per un individuo di appartenere a due classi dichiarate come disgiunte.
+
+## Descrizione Ontologia
+
+Le macro-entità (classi dell’ontologia) individuate sono: Creative Work, Endeavour, Agent, Interpretation, Place, Responsible Entity, Season, Subject.
 FRBR è un'ontologia utile a dare una rappresentazione semi-formale delle informazioni bibliografiche.
 Da questa ontologia sono state importate alcune classi e relazioni come ad esempio la classe Endeavour (che rappresenta un qualsiasi prodotto di impresa artistica o creativa).
 
@@ -35,20 +49,6 @@ Da questa ontologia sono state importate alcune classi e relazioni come ad esemp
 
 Abbiamo importato anche alcune classi e relazioni dall'ontologia esterna fornita dall'autore Luke Blaney usata per descrivere ed organizzare dati riguardanti le opere teatrali.
 Da questa ontologia sono state importate alcune classi e relazioni come ad esempio la classe Season (descrive il concetto di stagione nelle produzioni delle opere teatrali).
-
-## Reasoner Da Utilizzare
-
-Reasoner da utilizzare: HermiT 1.4.3.456
-
-Il ragionamento automatico, integrato negli editor di ontologie come Protégé sotto forma di plugin, svolge importanti funzioni per l'editing di ontologie.
-Non solo, infatti, permette all'utente di verificare le inferenze possibili sull'ontologia, e in particolare sugli individui che ne costituiscono la A-Box, ma supporta inoltre la progettazione e l'editing dell'ontologia stessa come insieme di classi e proprietà (T-Box).
-Per quanto riguarda il ragionamento automatico sulle classi il reasoner è in grado di effettuare inferenze sulla gerarchia delle classi ed individuare e segnalare eventuali inconsistenze.
-Nell'ambito degli individui il ragionamento automatico viene utilizzato per collocare automaticamente un individuo nella classe implicata dalle sue caratteristiche.
-Anche in questo caso il reasoner è in grado di riconoscere eventuali inconsistenze come ad esempio quella riguardante l'impossibilità per un individuo di appartenere a due classi dichiarate come disgiunte.
-
-## Descrizione dell’ontologia
-
-Le macro-entità (classi dell’ontologia) individuate sono: Creative Work, Endeavour, Agent, Interpretation, Place, Responsible Entity, Season, Subject.
 
 ### Indice delle classi
 - [Creative Work](#creative-work)
@@ -92,3 +92,28 @@ Concetto che serve a rappresentare le stagioni delle opere.
 
 ### Subject : 
 Concetto importato da frbr e serve a rappresentare un insieme aggiuntivo 	di entità che fungono da soggetti di opere. Ha come sottoclassi concept ed object anch'esse importate da frbr.
+
+## Data Properties
+
+
+Nell'immagine sulla destra possiamo notare le data property scelte per descrivere al meglio il dominio.
+Come da prassi alcune di queste data property sono state importate da ontologie esterne.
+Da schema.org abbiamo importato :
+* additional name
+* birthDatedeathDate
+* dateCreated
+* datePublished
+* description 	
+* familyName
+* genre
+* givenName
+* birthPlace
+* deathPlace
+* sameAs
+
+
+Da WikiData invece abbiamo importato :
+* catalogCode
+* instrumentation
+* tonality	
+* voice type
