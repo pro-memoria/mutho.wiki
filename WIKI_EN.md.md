@@ -8,7 +8,7 @@ This ontology serves to collect information about the plays.
 The information collected ranges from the composer of the work, the participating dancers, the geographical location where the work was held to the costume designers and much more.
 
 # Index
-- [Distinctive traits](#distinctive traits)
+- [Distinctive traits](#distinctive-traits)
 - [Reasoner To Use](#reasoner-to-use)
 - [Description Ontology and External Components](#description-ontology-and-external-components)
   - [Classes](#classes)
@@ -57,7 +57,7 @@ Some classes and relationships have been imported from this ontology, such as th
 - [Agent](#agent)
 - [Interpretation](#interpretation)
 - [Place](#place)
-- [Responsible Entity]
+- [Responsible Entity](#responsible-entity)
 - [Season](#season)
 - [Subject](#subject)
 
