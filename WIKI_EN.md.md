@@ -65,7 +65,7 @@ Some classes and relationships have been imported from this ontology, such as th
 Concept imported from schema.org and represents the most general type of creative work, including books, films, photographs, software programs. This concept has been set as equivalent to Work imported from the ontology frbr.
 
 ### Endeavour : 
-[Endeavour](https://github.com/pro-memoria/mutho/blob/master/img/Endeavour.PNG)
+![Endeavour](https://github.com/pro-memoria/mutho/blob/master/img/Endeavour.PNG)
 Concept imported from the ontology frbr and serves to describe the different aspects of artistic works that might interest the user.
 It presents as subclasses Expression, Item, Manifestation and Work, also imported from the ontology frbr.
 We focus for a few moments on the 4 listed subclasses, which are of fundamental importance for the modeling enclosed in the ontology. As we can see from the related image, different equivalence constraints are expressed that define more precisely the 4 subclasses.
@@ -76,7 +76,7 @@ Finally, the Work class represents, through equivalence constraints, the corresp
 These subclasses in turn present other Production subclasses imported from the ontology lukeBlaney, Performance, Act, Part, Track.
 
 ### Agent:
-Agent](https://github.com/pro-memoria/mutho/blob/master/img/Agent.PNG)
+![Agent](https://github.com/pro-memoria/mutho/blob/master/img/Agent.PNG)
 Concept imported from foaf Ontology and represents the concept of agent, moreover, as we can see from the related image, two subclasses have been introduced, Person (equivalent to the classes Person of w3.org and Person of schema.org) and Organization (equivalent to the classes Orgnization of schema.org and Corporate Body of frbr), both imported from the ontology foaf.
 
 
@@ -86,18 +86,18 @@ It represents the concept of interpretation and has been extended through the su
 The Character Portrayal class also has two equivalence constraints: one obliges the individual to play at most one character in that work and the second requires that the performance be included in at least one endeavour.
 
 ### Place : 
-Place :(https://github.com/pro-memoria/mutho/blob/master/img/Place.PNG)
+![Place](https://github.com/pro-memoria/mutho/blob/master/img/Place.PNG)
 Class used to represent the concept of place, has as subclass the Building class that represents the concept of building.
 
 ### Responsible Entity : 
-Responsible Entity](https://github.com/pro-memoria/mutho/blob/master/img/ResponsibleEntity.PNG)
+![Responsible Entity](https://github.com/pro-memoria/mutho/blob/master/img/ResponsibleEntity.PNG)
 Concept imported from the ontology frbr and represents those responsible for the intellectual or artistic content, production and physical dissemination or custody of any enterprise. The concept presents the CorporateBody class of the ontology frbr and Person of the ontology w3.org as subclasses and the same equivalence relationships represented in the subclasses of the Agent concept.
 
 ### Season : 
 Concept that serves to represent the seasons of the works.
 
 ### Subject : 
-Subject](https://github.com/pro-memoria/mutho/blob/master/img/Subject.PNG)
+![Subject](https://github.com/pro-memoria/mutho/blob/master/img/Subject.PNG)
 Concept imported by frbr and serves to represent an additional set of entities that act as subjects of works. It has as subclasses concepts and objects also imported as frbr.
 
 
@@ -126,9 +126,9 @@ From WikiData instead we imported :
 * Voice type
 
 ## Object Properties
-We show in the following images the list of object properties included in the ontology
+We show in the following images the list of object properties included in the ontology.
 
-[OBJProp1](https://github.com/pro-memoria/mutho/blob/master/img/objprop1.PNG)
-[OBJProp2](https://github.com/pro-memoria/mutho/blob/master/img/objprop2-1.PNG)
-[OBJProp2](https://github.com/pro-memoria/mutho/blob/master/img/objprop2-2.PNG)
-[OBJProp3](https://github.com/pro-memoria/mutho/blob/master/img/objprop3.PNG)
+![OBJProp1](https://github.com/pro-memoria/mutho/blob/master/img/objprop1.PNG)
+![OBJProp2](https://github.com/pro-memoria/mutho/blob/master/img/objprop2-1.PNG)
+![OBJProp2](https://github.com/pro-memoria/mutho/blob/master/img/objprop2-2.PNG)
+![OBJProp3](https://github.com/pro-memoria/mutho/blob/master/img/objprop3.PNG)
