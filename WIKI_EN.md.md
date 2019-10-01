@@ -81,7 +81,7 @@ Concept imported from foaf Ontology and represents the concept of agent, moreove
 
 
 ### Interpretation: 
-Interpretation](https://github.com/pro-memoria/mutho/blob/master/img/Interpretation.PNG)
+![Interpretation](https://github.com/pro-memoria/mutho/blob/master/img/Interpretation.PNG)
 It represents the concept of interpretation and has been extended through the subclasses Instrument, Role and Character Portrayal (it represents the character interpreted in the work).
 The Character Portrayal class also has two equivalence constraints: one obliges the individual to play at most one character in that work and the second requires that the performance be included in at least one endeavour.
 
@@ -113,9 +113,9 @@ From schema.org we imported :
 * description 	
 * FamilyName
 * Genre
-* ? givenName ?
+* givenName
 * birthPlace
-* ? deathPlace ?
+* deathPlace
 * sameAs
 
 
