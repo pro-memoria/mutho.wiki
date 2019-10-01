@@ -9,11 +9,10 @@ Le informazioni raccolte spaziano dal compositore dell'opera, ai ballerini parte
 # Index
 - [Tratti Distintivi](#tratti-distintivi)
 - [Reasoner Da Utilizzare](#reasoner-da-utilizzare)
-- [Descrizione Ontologia](#descrizione-ontologia)
-  - [Componenti Esterne](#componenti-esterne)
+- [Descrizione Ontologia e Componenti Esterne](#descrizione-ontologia-e-componenti-esterne)
   - [Classi](#classi)
-  - [Object Properties](#object-properties)
   - [Data Properties](#data-properties)
+  - [Object Properties](#object-properties)
 
 ## Tratti Distintivi
 
@@ -34,9 +33,10 @@ Per quanto riguarda il ragionamento automatico sulle classi il reasoner è in gr
 Nell'ambito degli individui il ragionamento automatico viene utilizzato per collocare automaticamente un individuo nella classe implicata dalle sue caratteristiche.
 Anche in questo caso il reasoner è in grado di riconoscere eventuali inconsistenze come ad esempio quella riguardante l'impossibilità per un individuo di appartenere a due classi dichiarate come disgiunte.
 
-## Descrizione Ontologia
+## Descrizione Ontologia e Componenti Esterne
 
 Le macro-entità (classi dell’ontologia) individuate sono: Creative Work, Endeavour, Agent, Interpretation, Place, Responsible Entity, Season, Subject.
+
 FRBR è un'ontologia utile a dare una rappresentazione semi-formale delle informazioni bibliografiche.
 Da questa ontologia sono state importate alcune classi e relazioni come ad esempio la classe Endeavour (che rappresenta un qualsiasi prodotto di impresa artistica o creativa).
 
@@ -50,7 +50,7 @@ Da questa ontologia sono state importate alcune classi e relazioni come ad esemp
 Abbiamo importato anche alcune classi e relazioni dall'ontologia esterna fornita dall'autore Luke Blaney usata per descrivere ed organizzare dati riguardanti le opere teatrali.
 Da questa ontologia sono state importate alcune classi e relazioni come ad esempio la classe Season (descrive il concetto di stagione nelle produzioni delle opere teatrali).
 
-### Indice delle classi
+### Classi
 - [Creative Work](#creative-work)
 - [Endeavour](#endeavour)
 - [Agent](#agent)
@@ -64,6 +64,7 @@ Da questa ontologia sono state importate alcune classi e relazioni come ad esemp
 Concetto importato da schema.org e rappresenta il tipo più generico di lavoro creativo, inclusi libri, film, fotografie, programmi software. Questo concetto è stato impostato come equivalente a Work importato dall'ontologia frbr.
 
 ### Endeavour : 
+![Endeavour](https://github.com/pro-memoria/mutho/blob/master/img/Endeavour.PNG)
 Concetto importato dall'ontologia frbr e serve a descrivere i     differenti aspetti di opere artistiche che potrebbero 	interessare   all'utente.
 Presenta come sottoclassi Expression, Item, Manifestation e Work,	anch'esse importate dall'ontologia frbr.
 Ci concentriamo per qualche istante sulle 4 sottoclassi elencate, di fondamentale importanza ai fini della modellazione racchiusa nell'ontologia. Come possiamo notare dall'immagine correlata vengono espressi diversi vincoli di equivalenza che definiscono con più precisione le 4 sottoclassi.
@@ -73,24 +74,29 @@ La classe Manifestation invece viene rappresentata come 	l'incarnazione fisica d
 Infine la classe Work rappresenta tramite vincoli di equivalenza 	il concetto corrispondente una distinta creazione intellettuale o 	artistica. Un'opera è un'entità astratta; non esiste un singolo 	oggetto materiale che si possa indicare come opera. Riconosciamo l'opera attraverso le singole realizzazioni o espressioni dell'opera, ma l'opera stessa esiste solo nella comunanza di contenuti tra le varie espressioni dell'opera. Ad esempio, quando parliamo dell'Iliade di Omero come opera, il nostro punto di riferimento non è una particolare recitazione o testo dell'opera, ma la creazione intellettuale che sta dietro tutte le varie espressioni dell'opera.
 Queste sottoclassi presentano a loro volta altre sottoclassi 	Production importato dall'ontologia lukeBlaney, Performance, Act, Part, Track.
 
-### Agent: 
+### Agent:
+![Agent](https://github.com/pro-memoria/mutho/blob/master/img/Agent.PNG)
 Concetto importato da foaf Ontology e rappresenta il concetto di agente, inoltre, come possiamo notare dall'immagine correlata sono state introdotte due sottoclassi, Person (equivalente alle classi Person di w3.org e Person di schema.org) e Organization (equivalente alle classi Orgnization di schema.org e Corporate Body di frbr), entrambe importate dall'ontologia foaf.
 
 
 ### Interpretation: 
+![Interpretation](https://github.com/pro-memoria/mutho/blob/master/img/Interpretation.PNG)
 Rappresenta il concetto di interpretazione ed è stata estesa tramite le sottoclassi Instrument, Role e Character Portrayal (rappresenta il personaggio interpretato nell'opera).
 La classe Character Portrayal inoltre presenta due vincoli di 	equivalenza : uno vincola l'individuo ad interpretare al massimo un personaggio in quella opera e il secondo richiede che l'interpretazione sia inclusa in almeno un endeavour.
 
 ### Place : 
+![Place](https://github.com/pro-memoria/mutho/blob/master/img/Place.PNG)
 Classe usata per rappresentare il concetto di luogo, ha come sottoclasse la classe Building che rappresenta il concetto di edificio.
 
 ### Responsible Entity : 
+![Responsible Entity](https://github.com/pro-memoria/mutho/blob/master/img/ResponsibleEntity.PNG)
 Concetto importato dall'ontologia frbr e rappresenta i responsabili del contenuto intellettuale o artistico, della produzione e 	diffusione fisica o della custodia di qualsiasi impresa. Il concetto presenta la classe CorporateBody dell'ontologia frbr e Person dell'ontologia w3.org come sottoclassi e le stesse relazioni di equivalenza rappresentate nelle sottoclassi del concetto Agent.
 
 ### Season : 
 Concetto che serve a rappresentare le stagioni delle opere.
 
 ### Subject : 
+![Subject](https://github.com/pro-memoria/mutho/blob/master/img/Subject.PNG)
 Concetto importato da frbr e serve a rappresentare un insieme aggiuntivo 	di entità che fungono da soggetti di opere. Ha come sottoclassi concept ed object anch'esse importate da frbr.
 
 ## Data Properties
@@ -117,3 +123,10 @@ Da WikiData invece abbiamo importato :
 * instrumentation
 * tonality	
 * voice type
+
+## Object Properties
+Mostriamo nelle seguenti immagini l'elenco delle object properties inserite nell'ontologia
+
+![OBJProp1](https://github.com/pro-memoria/mutho/blob/master/img/objprop1.PNG)
+![OBJProp2](https://github.com/pro-memoria/mutho/blob/master/img/objprop2.PNG)
+![OBJProp3](https://github.com/pro-memoria/mutho/blob/master/img/objprop3.PNG)
