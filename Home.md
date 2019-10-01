@@ -128,5 +128,6 @@ Da WikiData invece abbiamo importato :
 Mostriamo nelle seguenti immagini l'elenco delle object properties inserite nell'ontologia
 
 ![OBJProp1](https://github.com/pro-memoria/mutho/blob/master/img/objprop1.PNG)
-![OBJProp2](https://github.com/pro-memoria/mutho/blob/master/img/objprop2.PNG)
+![OBJProp2](https://github.com/pro-memoria/mutho/blob/master/img/objprop2-1.PNG)
+![OBJProp2](https://github.com/pro-memoria/mutho/blob/master/img/objprop2-2.PNG)
 ![OBJProp3](https://github.com/pro-memoria/mutho/blob/master/img/objprop3.PNG)
